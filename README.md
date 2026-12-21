@@ -18,17 +18,22 @@ The system provides a simple way for library staff or users to enter the name of
 
 - C++
 - Object-oriented programming concepts
+- Code::Blocks project configuration
 
 ## How to Run
 
-Compile the C++ source files using a C++ compiler. For example:
+The project was developed for Windows and can be opened directly with Code::Blocks using `BookMS.cbp`.
 
-```bash
-g++ -std=c++17 -o library_management main.cpp
-./library_management
-```
+To compile it on Windows with MinGW, open `BookMS.cbp` in Code::Blocks and build the project.
 
-Adjust the command if the project source files use different names.
+The application stores borrowing records in text files in the project directory:
+
+- `studIDFile.txt`
+- `studNameFile.txt`
+- `bookIDFile.txt`
+- `bookNameFile.txt`
+- `libFile.txt`
+- `dateFile.txt`
 
 ## Purpose
 
